@@ -1,0 +1,54 @@
+# Local datasets, model parameters and manuscript
+/data/
+/weights/
+/dash.pdf
+*.pkl
+*.pickle
+*.tfrecord*
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.bin
+!/metadrive/assets/models/pedestrian/scene.bin
+*_actor
+*_critic
+*_actor_optimizer
+*_critic_optimizer
+
+# Build products and Python caches
+/build/
+/dist/
+*.egg-info/
+*.so
+*.pyd
+*.o
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+
+# Local environments, editor settings and run output
+.env
+.env.*
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+*.log
+/logs/
+/runs/
+/outputs/
+/checkpoints/
+/wandb/
+
+# Local results and spreadsheets
+/results/
+*.xlsx
+~$*.xlsx
